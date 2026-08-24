@@ -8,15 +8,20 @@
 
 ## 打開
 
-在這個資料夾開終端機，貼：
+要有 Node.js。在終端機貼：
 
 ```
+git clone https://github.com/Tienxiang0520/KeyCircle.git
+cd KeyCircle
+npm install
 npx --yes serve .
 ```
 
+已經有這個資料夾就跳過 clone，從 `cd KeyCircle` 開始。
+
 等它印出網址，用瀏覽器開 **localhost** 那一條（這台電腦不要用 `127.0.0.1`）。
 
-終端機不要關。關掉伺服器就停。下次還是先跑同一條指令再玩。
+終端機不要關。關掉伺服器就停。之後再開，在這個資料夾再跑 `npx --yes serve .` 就好（`npm install` 只第一次要）。
 
 遊戲本體三個檔：`index.html`（畫面結構）、`style.css`（樣子）、`game.js`（玩法）。換歌、換背景、換模式還是只改 `config.json` 和資料夾裡的檔，不必開這三個。
 
