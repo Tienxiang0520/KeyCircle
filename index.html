@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KeyCircle</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="game-container">
+        <div id="bg-layer"></div>
+        <div id="score">Score: 0</div>
+        <div id="center-ui">
+            <div id="center-title"></div>
+            <div id="center-msg">載入中...</div>
+            <div id="pressed-key-display"></div>
+            <div id="status-msg"></div>
+            <div id="config-warning">讀不到設定，請用本機網頁打開這個資料夾，不要雙擊 index.html</div>
+        </div>
+        <div id="judgment">Perfect</div>
+    </div>
+
+    <!-- js-yaml 必須在 game.js 之前載入 -->
+    <script src="node_modules/js-yaml/dist/js-yaml.min.js"></script>
+    <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+# ===== Node =====
+node_modules/
+
+# ===== 建置產物 =====
+dist/
+
+# ===== 你自己的音檔（不進版控；資料夾留著）=====
+audio/*
+!audio/.gitkeep
+*.mp3
+*.ogg
+*.wav
+*.flac
+*.m4a
+
+# ===== 日誌 / 密鑰 =====
+*.log
+.env
+.env.local
+.env.*.local
+
+# ===== 編輯器 / 作業系統 =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 暫存 =====
+*.tmp
+*.bak
